@@ -1,5 +1,5 @@
 # Commands för Linux 
-##shutdown
+## shutdown
 *   --help      Show this help
 * -H --halt      Halt the machine
 *  -P --poweroff  Power-off the machine
