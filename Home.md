@@ -94,6 +94,112 @@
   cat f - g  Output f's contents, then standard input, then g's contents.
   cat        Copy standard input to standard output.
 
- 
+## echo
+* skriver ut det du skriver efter echo lamm så skriver de ut lammn
+## history
+* Skriver ut föregående kommandon
+*      -c	clear the history list by deleting all of the entries
+*      -d offset	delete the history entry at position OFFSET.
+*    
+*      -a	append history lines from this session to the history file
+*      -n	read all history lines not already read from the history file
+*    		and append them to the history list
+*      -r	read the history file and append the contents to the history
+*    		list
+*      -w	write the current history to the history file
+    
+*      -p	perform history expansion on each ARG and display the result
+    		without storing it in the history list
+*      -s	append the ARGs to the history list as a single entry
 
-  
+## mkdir 
+* Make directory gör en ny mapp med det namn du väljer mkdir banan
+## cp
+* cp copy kopierar en mapp eller fil   
+*  -a, --archive                same as -dR --preserve=all
+      --attributes-only        don't copy the file data, just the attributes
+      --backup[=CONTROL]       make a backup of each existing destination file
+*  -b                           like --backup but does not accept an argument
+      --copy-contents          copy contents of special files when recursive
+*  -d                           same as --no-dereference --preserve=links
+*  -f, --force                  if an existing destination file cannot be
+                                 opened, remove it and try again (this option
+                                 is ignored when the -n option is also used)
+*  -i, --interactive            prompt before overwrite (overrides a previous -n
+                                  option)
+*  -H                           follow command-line symbolic links in SOURCE
+*  -l, --link                   hard link files instead of copying
+*  -L, --dereference            always follow symbolic links in SOURCE
+*  -n, --no-clobber             do not overwrite an existing file (overrides
+                                 a previous -i option)
+*  -P, --no-dereference         never follow symbolic links in SOURCE
+*  -p                           same as --preserve=mode,ownership,timestamps
+*      --preserve[=ATTR_LIST]   preserve the specified attributes (default:
+                                 mode,ownership,timestamps), if possible
+                                 additional attributes: context, links, xattr,
+                                 all
+*      --no-preserve=ATTR_LIST  don't preserve the specified attributes
+*     --parents                use full source file name under DIRECTORY
+*  -R, -r, --recursive          copy directories recursively
+*      --reflink[=WHEN]         control clone/CoW copies. See below
+*      --remove-destination     remove each existing destination file before
+                                 attempting to open it (contrast with --force)
+*      --sparse=WHEN            control creation of sparse files. See below
+*      --strip-trailing-slashes  remove any trailing slashes from each SOURCE
+                                 argument
+*  -s, --symbolic-link          make symbolic links instead of copying
+*  -S, --suffix=SUFFIX          override the usual backup suffix
+*  -t, --target-directory=DIRECTORY  copy all SOURCE arguments into DIRECTORY
+*  -T, --no-target-directory    treat DEST as a normal file
+*  -u, --update                 copy only when the SOURCE file is newer
+                                 than the destination file or when the
+                                 destination file is missing
+*  -v, --verbose                explain what is being done
+*  -x, --one-file-system        stay on this file system
+*  -Z                           set SELinux security context of destination
+                                 file to default type
+*      --context[=CTX]          like -Z, or if CTX is specified then set the
+                                 SELinux or SMACK security context to CTX
+*      --help     display this help and exit
+*      --version  output version information and exit
+## mv
+* move flyttar mappar mv <mappnamn>
+*      --backup[=CONTROL]       make a backup of each existing destination file
+*  -b                           like --backup but does not accept an argument
+*  -f, --force                  do not prompt before overwriting
+*  -i, --interactive            prompt before overwrite
+*  -n, --no-clobber             do not overwrite an existing file
+* If you specify more than one of -i, -f, -n, only the final one takes effect.
+      --strip-trailing-slashes  remove any trailing slashes from each SOURCE
+                                 argument
+*  -S, --suffix=SUFFIX          override the usual backup suffix
+*  -t, --target-directory=DIRECTORY  move all SOURCE arguments into DIRECTORY
+*  -T, --no-target-directory    treat DEST as a normal file
+*  -u, --update                 move only when the SOURCE file is newer
+                                 than the destination file or when the
+                                 destination file is missing
+*  -v, --verbose                explain what is being done
+*  -Z, --context                set SELinux security context of destination
+                                 file to default type
+*      --help     display this help and exit
+*      --version  output version information and exit
+## rm 
+* rm står för remove
+*  -f, --force           ignore nonexistent files and arguments, never prompt
+*  -i                    prompt before every removal
+*  -I                    prompt once before removing more than three files, or
+                          when removing recursively; less intrusive than -i,
+                          while still giving protection against most mistakes
+*      --interactive[=WHEN]  prompt according to WHEN: never, once (-I), or
+                          always (-i); without WHEN, prompt always
+*      --one-file-system  when removing a hierarchy recursively, skip any
+                          directory that is on a file system different from
+                          that of the corresponding command line argument
+*     --no-preserve-root  do not treat '/' specially
+*     --preserve-root   do not remove '/' (default)
+*  -r, -R, --recursive   remove directories and their contents recursively
+* -d, --dir             remove empty directories
+*  -v, --verbose         explain what is being done
+*      --help     display this help and exit
+*      --version  output version information and exit
+ 
