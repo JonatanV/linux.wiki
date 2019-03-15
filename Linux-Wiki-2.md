@@ -3,6 +3,10 @@
 
 * Hypertext Transfer Protocol Secure (HTTPS) är ett protokoll för krypterad transport av data för HTTP-protokollet.
 
+# DNS
+
+*Data networlk system
+
 # TCP/IP ipv4/ipv6
 
 * TCP - Transmission Control Protocol (TCP) är ett förbindelseorienterat dataöverföringsprotokoll som används för huvuddelen av all kommunikation över Internet.
