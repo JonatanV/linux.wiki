@@ -32,3 +32,15 @@ En port används i datorteknik i flera betydelser. Internet-protokollen TCP och 
 # wifi/säkerhet
 
 Wi-Fi (['wifi] eller engelska: ['waifai]), wifi eller wi-fi är en teknik för trådlösa nätverk. Det är ursprungligen ett handelsnamn lanserat av branschorganisationen Wi-Fi Alliance för att beskriva teknik baserade på standarder i familjen IEEE 802.11. Syftet med wifi är att genom tester och efterföljande certifiering garantera att produkter fungerar tillsammans. Numera används ofta begreppet som ett mer populärt och slagkraftigt sätt att beteckna trådlöst LAN ("WLAN") över IEEE 802.11-standarden. Det har visat sig vara tydligare att använda begreppet wifi än WLAN eftersom man då med svenskt uttal förhindrar sammanblandning med VLAN. Varumärkena Wi-Fi och Wi-Fi CERTIFIED ägs av Wi-Fi Alliance.
+
+# telnet
+
+Telnet är ett nätverksprotokoll för Internet främst avsett för textbaserad inloggning på olika datorer, men också för annan textbaserad kommunikation, till exempel mellan automatiserade processer. Protokollet definierar ett antal avancerade funktioner, men protokollet och telnet-programmen används också för enkel textbaserad kommunikation med serverprocesser som inte nödvändigtvis stöder dessa. 
+
+# ftp
+
+File Transfer Protocol eller FTP, ett av de tidigaste populära filöverföringsprotokollen för Internet. FTP är ett kommandobaserat protokoll för överföring av text och binära datafiler. Den första specifikationen skrevs redan 1971.
+
+# smtp
+
+Simple Mail Transfer Protocol är det vanligaste kommunikationsprotokollet för att leverera elektronisk post. Den ursprungliga specifikationen av protokollet skriven av Jonathan B. Postel 1982 var i kraft till 2001, med ett antal utökningar
