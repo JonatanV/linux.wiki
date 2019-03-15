@@ -29,6 +29,19 @@ User Datagram Protocol (UDP) är ett förbindelselöst protokoll i transportskik
 
 En port används i datorteknik i flera betydelser. Internet-protokollen TCP och UDP använder portar numrerade 0–65 535 som en adress som i praktiken visar vilken process på en viss dator datapaketen hänför sig till. 
 
+* TCP och UDP använder portar 0-65 och 535
+
+* mySQL använder port3306
+
+* SSH använder port 22
+
+* DNS använder port 53
+
+* FTP använder port 21
+
+* Telnet använder port 23
+
+* SMTP använder port25, 465 0ch 587
 # wifi/säkerhet
 
 Wi-Fi (['wifi] eller engelska: ['waifai]), wifi eller wi-fi är en teknik för trådlösa nätverk. Det är ursprungligen ett handelsnamn lanserat av branschorganisationen Wi-Fi Alliance för att beskriva teknik baserade på standarder i familjen IEEE 802.11. Syftet med wifi är att genom tester och efterföljande certifiering garantera att produkter fungerar tillsammans. Numera används ofta begreppet som ett mer populärt och slagkraftigt sätt att beteckna trådlöst LAN ("WLAN") över IEEE 802.11-standarden. Det har visat sig vara tydligare att använda begreppet wifi än WLAN eftersom man då med svenskt uttal förhindrar sammanblandning med VLAN. Varumärkena Wi-Fi och Wi-Fi CERTIFIED ägs av Wi-Fi Alliance.
